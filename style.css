@@ -1,0 +1,60 @@
+body{
+background-color:#1e1e2f;
+color:#ffffff;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+aside{
+    width:220px ;
+    height: 100vh;
+    background-color:rgb(33, 35, 73);
+    padding: 20px;
+    border-radius: 16px;
+    
+}
+
+aside h2{
+    text-align: center;
+}
+
+aside ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap:15px
+}
+
+aside a{
+    text-decoration: none;
+    color: #ffffff;
+     transition: 0.3;
+}
+
+aside li{
+    text-align: center;
+}
+
+aside a:hover{
+    background-color:#45456b;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.container{
+    display: flex;
+    gap: 10px;
+}
+
+main{
+    flex:1;
+    padding: 20px;
+    background-color: #28283d;
+    border-radius: 16px;
+}
+
+.cards{
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
